@@ -28,4 +28,4 @@ The most important topics I learned from this project were:
 - Setting up layers in a yocto Image.
 - Different types of init package manager.
 - Setup of the OE4T Tegra Demo Distro.
-- How to pass on a device on the target to a Docker Container.
+- How to pass on a device on the target to a Docker Container and working with Docker.
