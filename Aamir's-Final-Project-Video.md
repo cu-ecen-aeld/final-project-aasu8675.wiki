@@ -6,6 +6,7 @@ See <TODO: insert link to video>
 
 The video demonstrates:
 
+- Working Demo of Project
 - Setup of Yocto Repository
 - Addition of Custom layer[meta-nanovision-ai] for GPIO Device Driver 
 - GPIO Device Driver Packages and supporting packages which include startup service scripts and a test application
