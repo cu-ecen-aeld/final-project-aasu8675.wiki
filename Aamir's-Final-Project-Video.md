@@ -4,9 +4,9 @@ This page provide's an overview of Aamir's contribution to the AESD Final Projec
 # Video Outline
 Link: https://drive.google.com/drive/folders/1kX3BLeG37rZelC-n3clVatyVgzaP9p7Q?usp=sharing
 
-The video demonstrates:
+The videos demonstrate:
 
-- Addition of Custom layer[meta-nanovision-ai] for GPIO Device Driver 
+- Yocto Setup, Addition of Custom layer[meta-nanovision-ai] for GPIO Device Driver 
 - GPIO Device Driver Packages and supporting packages which include startup service scripts and a test application
 - GPIO Device Driver Integration in Application Code on the Docker Container showcasing Final Application
 - Working Demo of Project
