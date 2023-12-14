@@ -6,11 +6,10 @@ See <TODO: insert link to video>
 
 The video demonstrates:
 
-- Working Demo of Project
 - Addition of Custom layer[meta-nanovision-ai] for GPIO Device Driver 
 - GPIO Device Driver Packages and supporting packages which include startup service scripts and a test application
 - GPIO Device Driver Integration in Application Code on the Docker Container showcasing Final Application
-
+- Working Demo of Project
 
 # Challenges
 My most difficult challenge when implementing this project were:
@@ -25,7 +24,6 @@ My most difficult challenge when implementing this project were:
 
 # Lessons Learned
 The most important topics I learned from this project were:
-- Setting up layers in a yocto Image.
-- Different types of init package manager.
-- Setup of the OE4T Tegra Demo Distro.
-- Target interfacing of a device with a Docker Container.
+- I learnt more about how the docker platform works and its essential use.
+- Time allocation for specific tasks was a key learning, considering that the Jetson Nano had lesser documentation which resulted in higher unpredictability in a task being performed. My debugging skills and the manner in which I was approaching tasks got better by the end of sprint3.
+- Understanding how layers get referenced and their addition was another key learning I had.
